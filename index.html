@@ -1,0 +1,8 @@
+const pir1Active = isOne(d.pir1);
+const pir2Active = isOne(d.pir2);
+
+const pirLabel = pir1Active || pir2Active ? "Mișcare" : "Normal";
+
+setText("pirBox", pirLabel);
+setText("pir1", pir1Active ? "Mișcare" : "Normal");
+setText("pir2", pir2Active ? "Mișcare" : "Normal");
